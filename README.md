@@ -27,7 +27,7 @@ HyQCA-Health — Zeitachse 2026–2027
               Q1         Q2           Q3         Q4      |   Q1       Q2       Q3       Q4
               -------    -------    -------    -------   |   ------   ------   ------   ------  |
 
-Paper         #-#-#-#    #-#-#-#    ------#    -------   |                                      |  300 %
+Paper         #-#-#-#    #-#-#-#    ------#    #------   |                                      |  300 %
 Dissertation  -------    -------    -------    #------   |   ------   ------   ------   x-----  |  100 %
 Validierung   -#--#--    -------    -------    -------   |   ------   ------   ------   ------  |  100 %
  
@@ -83,6 +83,8 @@ Wenn du dieses Projekt nutzt, zitiere bitte das Repository (und die zugehörigen
 ### 8. Villalba-Díez, J., Losada-González, J.C. Exploiting quantum chaos diagnostics in QAOA for enhanced hybrid quantum classical deep learning classification. Sci Rep 16, 15744 (2026). https://doi.org/10.1038/s41598-026-51870-8
 
 ### 9. Villalba-Díez, J., Bello-García, A. & Ordieres-Meré, J. Proton transport and polarization relaxation in $H_x$–NdNi $O_3$: literature-constrained reduced models and a recoverability diagnostic. Eur. Phys. J. B 99, 193 (2026). [https://doi.org/10.1140/epjb/s10051-026-01294-0](https://doi.org/10.1140/epjb/s10051-026-01294-0)
+
+### 10. Villalba-Díez, J., Ordieres-Meré, J. Topological quantum transistor: a standardized, braid-compiled primitive for quantum feature learning. Quantum Mach. Intell. 8, 132 (2026). [https://doi.org/10.1007/s42484-026-00475-5](https://doi.org/10.1007/s42484-026-00475-5)
 
 ## Dissertation
 
